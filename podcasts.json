@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-27T21:07:03.203458+00:00",
-  "date": "2026-11-27",
+  "fetched_at": "2026-11-28T19:55:12.096336+00:00",
+  "date": "2026-11-28",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,17 +11,17 @@
     },
     {
       "name": "The Daily",
-      "title": "From Wirecutter: Don\u2019t let Inflated Prices Ruin your Black Friday",
+      "title": "Pedro Pascal\u2019s Life Began With a Rupture. He\u2019s Still Coming to Terms With It.",
       "date": "Today",
-      "duration": "24 min",
+      "duration": "62 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
       "title": "AI is Too Big to Fail",
-      "date": "Today",
+      "date": "Nov 27",
       "duration": "27 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "AI + a16z",
