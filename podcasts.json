@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-28T19:55:12.096336+00:00",
-  "date": "2026-11-28",
+  "fetched_at": "2026-11-29T20:25:18.610008+00:00",
+  "date": "2026-11-29",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,17 +11,17 @@
     },
     {
       "name": "The Daily",
-      "title": "Pedro Pascal\u2019s Life Began With a Rupture. He\u2019s Still Coming to Terms With It.",
+      "title": "\u2018Modern Love\u2019: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
       "date": "Today",
-      "duration": "62 min",
+      "duration": "46 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "AI is Too Big to Fail",
-      "date": "Nov 27",
-      "duration": "27 min",
-      "is_today": false
+      "title": "The Personal Software People Are Actually Building With AI",
+      "date": "Today",
+      "duration": "22 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Creating Lead Generation Tools for Your Business",
-      "date": "Nov 26",
-      "duration": "12 min",
-      "is_today": false
+      "title": "OpenAI's OpenWorks Pays AI Consultants to Train Local Businesses",
+      "date": "Today",
+      "duration": "8 min",
+      "is_today": true
     }
   ]
 }
