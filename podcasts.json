@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-11-29T20:25:18.610008+00:00",
-  "date": "2026-11-29",
+  "fetched_at": "2026-12-01T01:49:54.963812+00:00",
+  "date": "2026-12-01",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "How ICE Training Turned Into a \u2018Catastrophic Failure,\u2019 and Grocery Stores\u2019 Thanksgiving Gamble",
-      "date": "Nov 25",
-      "duration": "11 min",
+      "title": "The Far Right\u2019s Big Night in Spain, and the Link Between Gold and Deadly Diseases",
+      "date": "Nov 30",
+      "duration": "10 min",
       "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "\u2018Modern Love\u2019: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
-      "date": "Today",
-      "duration": "46 min",
-      "is_today": true
+      "title": "Why A.I. Is Pitting Schools Against Google",
+      "date": "Nov 30",
+      "duration": "26 min",
+      "is_today": false
     },
     {
       "name": "AI Daily Brief",
-      "title": "The Personal Software People Are Actually Building With AI",
-      "date": "Today",
-      "duration": "22 min",
-      "is_today": true
+      "title": "AI Acceleration Controversies",
+      "date": "Nov 30",
+      "duration": "26 min",
+      "is_today": false
     },
     {
       "name": "AI + a16z",
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "OpenAI's OpenWorks Pays AI Consultants to Train Local Businesses",
-      "date": "Today",
-      "duration": "8 min",
-      "is_today": true
+      "title": "How AI Makes Content Clipping a Side Hustle",
+      "date": "Nov 30",
+      "duration": "11 min",
+      "is_today": false
     }
   ]
 }
