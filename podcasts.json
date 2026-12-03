@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-02T10:44:16.523508+00:00",
-  "date": "2026-12-02",
+  "fetched_at": "2026-12-03T14:59:39.675963+00:00",
+  "date": "2026-12-03",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Millions of Kids Are Losing Food Stamps, and Wall Street\u2019s Bad Month",
-      "date": "Dec 1",
-      "duration": "10 min",
-      "is_today": false
+      "title": "Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures",
+      "date": "Today",
+      "duration": "12 min",
+      "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
-      "date": "Dec 1",
-      "duration": "36 min",
-      "is_today": false
+      "title": "The Woman at the Center of the Nvidia Spy Saga",
+      "date": "Today",
+      "duration": "25 min",
+      "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "OpenAI Says the Future Must Stay in Human Hands",
-      "date": "Dec 1",
+      "title": "Bezos Is Back With America\u2019s Best Open AI Model",
+      "date": "Dec 2",
       "duration": "30 min",
       "is_today": false
     },
@@ -32,9 +32,9 @@
     },
     {
       "name": "Hugging Face",
-      "title": "How AI Makes Content Clipping a Side Hustle",
-      "date": "Nov 30",
-      "duration": "11 min",
+      "title": "OpenAI\u2019s Apple Suit as Anthropic Rejects Sabotage",
+      "date": "Dec 2",
+      "duration": "13 min",
       "is_today": false
     }
   ]
