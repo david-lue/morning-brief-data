@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-03T14:59:39.675963+00:00",
-  "date": "2026-12-03",
+  "fetched_at": "2026-12-04T20:42:34.564230+00:00",
+  "date": "2026-12-04",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures",
+      "title": "Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers",
       "date": "Today",
-      "duration": "12 min",
+      "duration": "16 min",
       "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "The Woman at the Center of the Nvidia Spy Saga",
+      "title": "The Public Interrogation of Jensen Huang",
       "date": "Today",
-      "duration": "25 min",
+      "duration": "34 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "Bezos Is Back With America\u2019s Best Open AI Model",
-      "date": "Dec 2",
-      "duration": "30 min",
+      "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+      "date": "Dec 3",
+      "duration": "34 min",
       "is_today": false
     },
     {
