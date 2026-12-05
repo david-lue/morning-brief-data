@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-04T20:42:34.564230+00:00",
-  "date": "2026-12-04",
+  "fetched_at": "2026-12-05T20:21:24.170032+00:00",
+  "date": "2026-12-05",
   "episodes": [
     {
       "name": "The Headlines",
       "title": "Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers",
-      "date": "Today",
+      "date": "Dec 4",
       "duration": "16 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "The Public Interrogation of Jensen Huang",
+      "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He\u2019d Earned It.",
       "date": "Today",
-      "duration": "34 min",
+      "duration": "61 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
-      "date": "Dec 3",
-      "duration": "34 min",
+      "title": "What the NSA\u2019s Warning About AI and Encryption Actually Means",
+      "date": "Dec 4",
+      "duration": "32 min",
       "is_today": false
     },
     {
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "OpenAI\u2019s Apple Suit as Anthropic Rejects Sabotage",
-      "date": "Dec 2",
-      "duration": "13 min",
-      "is_today": false
+      "title": "Google Releases MedGemma 2 as AI Deals and Chip Curbs Advance",
+      "date": "Today",
+      "duration": "27 min",
+      "is_today": true
     }
   ]
 }
