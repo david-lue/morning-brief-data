@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T20:21:24.170032+00:00",
-  "date": "2026-12-05",
+  "fetched_at": "2026-12-06T20:22:43.417928+00:00",
+  "date": "2026-12-06",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,17 +11,17 @@
     },
     {
       "name": "The Daily",
-      "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He\u2019d Earned It.",
+      "title": "The End of the Cybertruck, a Culture War on Wheels",
       "date": "Today",
-      "duration": "61 min",
+      "duration": "40 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "What the NSA\u2019s Warning About AI and Encryption Actually Means",
-      "date": "Dec 4",
-      "duration": "32 min",
-      "is_today": false
+      "title": "15 Ways to Do More With AI Right Now",
+      "date": "Today",
+      "duration": "25 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Google Releases MedGemma 2 as AI Deals and Chip Curbs Advance",
-      "date": "Today",
+      "date": "Dec 5",
       "duration": "27 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
