@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-06T20:22:43.417928+00:00",
-  "date": "2026-12-06",
+  "fetched_at": "2026-12-08T01:51:43.264882+00:00",
+  "date": "2026-12-08",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers",
-      "date": "Dec 4",
-      "duration": "16 min",
+      "title": "How Trump Has Secretly Funded His D.C. Makeover, and an Unnerving New Tech Trend",
+      "date": "Dec 7",
+      "duration": "11 min",
       "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "The End of the Cybertruck, a Culture War on Wheels",
-      "date": "Today",
-      "duration": "40 min",
-      "is_today": true
+      "title": "El Ni\u00f1o Is Here, and It\u2019s Brutal",
+      "date": "Dec 7",
+      "duration": "29 min",
+      "is_today": false
     },
     {
       "name": "AI Daily Brief",
-      "title": "15 Ways to Do More With AI Right Now",
-      "date": "Today",
-      "duration": "25 min",
-      "is_today": true
+      "title": "AI Reignites the Fight Over Who Controls Encryption",
+      "date": "Dec 7",
+      "duration": "29 min",
+      "is_today": false
     },
     {
       "name": "AI + a16z",
