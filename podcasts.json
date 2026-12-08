@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-08T01:51:43.264882+00:00",
+  "fetched_at": "2026-12-08T23:28:37.020753+00:00",
   "date": "2026-12-08",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "How Trump Has Secretly Funded His D.C. Makeover, and an Unnerving New Tech Trend",
-      "date": "Dec 7",
-      "duration": "11 min",
-      "is_today": false
+      "title": "What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam",
+      "date": "Today",
+      "duration": "10 min",
+      "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "El Ni\u00f1o Is Here, and It\u2019s Brutal",
-      "date": "Dec 7",
-      "duration": "29 min",
-      "is_today": false
+      "title": "The Secret Money Behind Trump\u2019s D.C. Makeover",
+      "date": "Today",
+      "duration": "25 min",
+      "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "AI Reignites the Fight Over Who Controls Encryption",
-      "date": "Dec 7",
-      "duration": "29 min",
-      "is_today": false
+      "title": "Apparently Anthropic Just Solved Math",
+      "date": "Today",
+      "duration": "26 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Google Releases MedGemma 2 as AI Deals and Chip Curbs Advance",
-      "date": "Dec 5",
-      "duration": "27 min",
-      "is_today": false
+      "title": "Claude Outage, AI Freeze and OpenAI's Revenue Focus",
+      "date": "Today",
+      "duration": "22 min",
+      "is_today": true
     }
   ]
 }
