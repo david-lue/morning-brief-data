@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-08T23:28:37.020753+00:00",
-  "date": "2026-12-08",
+  "fetched_at": "2026-12-10T02:54:07.013270+00:00",
+  "date": "2026-12-10",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam",
-      "date": "Today",
-      "duration": "10 min",
-      "is_today": true
+      "title": "The Missing Epstein Files, and a New Era of Space Warfare",
+      "date": "Dec 9",
+      "duration": "9 min",
+      "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "The Secret Money Behind Trump\u2019s D.C. Makeover",
-      "date": "Today",
-      "duration": "25 min",
-      "is_today": true
+      "title": "Inside the Freakout Over Encryption",
+      "date": "Dec 9",
+      "duration": "24 min",
+      "is_today": false
     },
     {
       "name": "AI Daily Brief",
-      "title": "Apparently Anthropic Just Solved Math",
+      "title": "The Quiet Nationalization of AI",
       "date": "Today",
-      "duration": "26 min",
+      "duration": "23 min",
       "is_today": true
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Claude Outage, AI Freeze and OpenAI's Revenue Focus",
-      "date": "Today",
+      "date": "Dec 8",
       "duration": "22 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
