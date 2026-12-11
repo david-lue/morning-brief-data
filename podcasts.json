@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-10T02:54:07.013270+00:00",
-  "date": "2026-12-10",
+  "fetched_at": "2026-12-11T05:46:45.500225+00:00",
+  "date": "2026-12-11",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "The Missing Epstein Files, and a New Era of Space Warfare",
-      "date": "Dec 9",
-      "duration": "9 min",
+      "title": "A Top Commander\u2019s Secret Warning on Iran, and How Emissions Surged at Musk\u2019s Data Center",
+      "date": "Dec 10",
+      "duration": "11 min",
       "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "Inside the Freakout Over Encryption",
-      "date": "Dec 9",
-      "duration": "24 min",
+      "title": "From Schumer to A.O.C.: The Democrats\u2019 Generational Shift",
+      "date": "Dec 10",
+      "duration": "33 min",
       "is_today": false
     },
     {
       "name": "AI Daily Brief",
-      "title": "The Quiet Nationalization of AI",
-      "date": "Today",
-      "duration": "23 min",
-      "is_today": true
+      "title": "I Made 47 Predictions About AI. Here\u2019s How I Did",
+      "date": "Dec 10",
+      "duration": "35 min",
+      "is_today": false
     },
     {
       "name": "AI + a16z",
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Claude Outage, AI Freeze and OpenAI's Revenue Focus",
-      "date": "Dec 8",
-      "duration": "22 min",
-      "is_today": false
+      "title": "Anthropic's New Features, Government's AI Control",
+      "date": "Today",
+      "duration": "20 min",
+      "is_today": true
     }
   ]
 }
