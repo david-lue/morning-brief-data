@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-11T05:46:45.500225+00:00",
-  "date": "2026-12-11",
+  "fetched_at": "2026-12-12T05:46:15.798462+00:00",
+  "date": "2026-12-12",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "A Top Commander\u2019s Secret Warning on Iran, and How Emissions Surged at Musk\u2019s Data Center",
-      "date": "Dec 10",
-      "duration": "11 min",
+      "title": "U.S. Tells Cuba\u2019s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak",
+      "date": "Dec 11",
+      "duration": "15 min",
       "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "From Schumer to A.O.C.: The Democrats\u2019 Generational Shift",
-      "date": "Dec 10",
-      "duration": "33 min",
+      "title": "A Supreme Court Showdown on Deportations",
+      "date": "Dec 11",
+      "duration": "28 min",
       "is_today": false
     },
     {
       "name": "AI Daily Brief",
-      "title": "I Made 47 Predictions About AI. Here\u2019s How I Did",
-      "date": "Dec 10",
-      "duration": "35 min",
+      "title": "An AI Pause Is Becoming a Real Possibility",
+      "date": "Dec 11",
+      "duration": "23 min",
       "is_today": false
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Anthropic's New Features, Government's AI Control",
-      "date": "Today",
+      "date": "Dec 11",
       "duration": "20 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
