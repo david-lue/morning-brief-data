@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-16T05:52:35.157271+00:00",
+  "fetched_at": "2026-12-16T20:59:18.502682+00:00",
   "date": "2026-12-16",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia",
-      "date": "Dec 15",
+      "title": "Minnesota Charges Agent in Alex Pretti Killing, and an Emotional Return in Ukraine",
+      "date": "Today",
       "duration": "9 min",
-      "is_today": false
+      "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
-      "date": "Dec 15",
-      "duration": "26 min",
-      "is_today": false
+      "title": "A New, Fragile Coalition Takes Power in Israel",
+      "date": "Today",
+      "duration": "32 min",
+      "is_today": true
     },
     {
       "name": "AI Daily Brief",
