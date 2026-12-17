@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-16T20:59:18.502682+00:00",
-  "date": "2026-12-16",
+  "fetched_at": "2026-12-17T17:52:59.416145+00:00",
+  "date": "2026-12-17",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Minnesota Charges Agent in Alex Pretti Killing, and an Emotional Return in Ukraine",
+      "title": "Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools",
       "date": "Today",
-      "duration": "9 min",
+      "duration": "10 min",
       "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "A New, Fragile Coalition Takes Power in Israel",
+      "title": "The Killing of Jacky Liang and the Reckoning It Provoked",
       "date": "Today",
-      "duration": "32 min",
+      "duration": "30 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "The Next Big Shift in How We Use AI",
-      "date": "Dec 15",
-      "duration": "28 min",
+      "title": "The Two Great Fears Driving the AI Debate",
+      "date": "Dec 16",
+      "duration": "30 min",
       "is_today": false
     },
     {
