@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-17T17:52:59.416145+00:00",
-  "date": "2026-12-17",
+  "fetched_at": "2026-12-18T17:39:41.340458+00:00",
+  "date": "2026-12-18",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools",
+      "title": "Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s",
       "date": "Today",
-      "duration": "10 min",
+      "duration": "14 min",
       "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "The Killing of Jacky Liang and the Reckoning It Provoked",
+      "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
       "date": "Today",
-      "duration": "30 min",
+      "duration": "36 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "The Two Great Fears Driving the AI Debate",
-      "date": "Dec 16",
-      "duration": "30 min",
+      "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+      "date": "Dec 17",
+      "duration": "28 min",
       "is_today": false
     },
     {
