@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-18T17:39:41.340458+00:00",
-  "date": "2026-12-18",
+  "fetched_at": "2026-12-19T16:56:23.855485+00:00",
+  "date": "2026-12-19",
   "episodes": [
     {
       "name": "The Headlines",
       "title": "Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s",
-      "date": "Today",
+      "date": "Dec 18",
       "duration": "14 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+      "title": "Andrew Garfield Feels It All. Including in This Interview.",
       "date": "Today",
-      "duration": "36 min",
+      "duration": "46 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
-      "date": "Dec 17",
-      "duration": "28 min",
+      "title": "AI Is Moving Faster Than Science Can Keep Up",
+      "date": "Dec 18",
+      "duration": "30 min",
       "is_today": false
     },
     {
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Anthropic's New Features, Government's AI Control",
-      "date": "Dec 11",
-      "duration": "20 min",
-      "is_today": false
+      "title": "Grok Model Update",
+      "date": "Today",
+      "duration": "18 min",
+      "is_today": true
     }
   ]
 }
