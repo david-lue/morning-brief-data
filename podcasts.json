@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-19T16:56:23.855485+00:00",
-  "date": "2026-12-19",
+  "fetched_at": "2026-12-20T17:13:14.714315+00:00",
+  "date": "2026-12-20",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,17 +11,17 @@
     },
     {
       "name": "The Daily",
-      "title": "Andrew Garfield Feels It All. Including in This Interview.",
+      "title": "This List Will Make Your Life Better in 2027",
       "date": "Today",
-      "duration": "46 min",
+      "duration": "43 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "AI Is Moving Faster Than Science Can Keep Up",
-      "date": "Dec 18",
-      "duration": "30 min",
-      "is_today": false
+      "title": "12 Ways Real People Are Using AI",
+      "date": "Today",
+      "duration": "24 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Grok Model Update",
-      "date": "Today",
+      "date": "Dec 19",
       "duration": "18 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
