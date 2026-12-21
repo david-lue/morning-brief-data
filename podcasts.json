@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-20T17:13:14.714315+00:00",
-  "date": "2026-12-20",
+  "fetched_at": "2026-12-21T21:00:08.506070+00:00",
+  "date": "2026-12-21",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s",
-      "date": "Dec 18",
-      "duration": "14 min",
-      "is_today": false
+      "title": "Trump Officials Celebrate Immigrant Exodus, and Iran\u2019s Big Bet on Gold",
+      "date": "Today",
+      "duration": "10 min",
+      "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "This List Will Make Your Life Better in 2027",
+      "title": "The Web of Influence Revealed in the Epstein Files",
       "date": "Today",
-      "duration": "43 min",
+      "duration": "36 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "12 Ways Real People Are Using AI",
+      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
       "date": "Today",
-      "duration": "24 min",
+      "duration": "31 min",
       "is_today": true
     },
     {
