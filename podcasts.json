@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-22T19:13:18.842066+00:00",
-  "date": "2026-12-22",
+  "fetched_at": "2026-12-23T18:56:37.521940+00:00",
+  "date": "2026-12-23",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "Israel\u2019s New Prime Minister Heads to Mar-a-Lago, and Americans Can\u2019t Afford Dental Care",
+      "title": "U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump\u2019s $25 Million Red Cross Headquarters Deal",
       "date": "Today",
-      "duration": "10 min",
+      "duration": "11 min",
       "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "A Beloved College Is Closing. It Won\u2019t Be the Last.",
+      "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
       "date": "Today",
-      "duration": "39 min",
+      "duration": "40 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
-      "date": "Dec 21",
-      "duration": "31 min",
-      "is_today": false
+      "title": "Claude Opus 5.6: Everything You Need to Know",
+      "date": "Today",
+      "duration": "26 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Grok Model Update",
-      "date": "Dec 19",
-      "duration": "18 min",
-      "is_today": false
+      "title": "Claude Opus 5.6, AI Agents, and the Future of Shopping",
+      "date": "Today",
+      "duration": "23 min",
+      "is_today": true
     }
   ]
 }
