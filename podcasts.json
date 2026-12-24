@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-23T18:56:37.521940+00:00",
-  "date": "2026-12-23",
+  "fetched_at": "2026-12-24T18:39:52.580936+00:00",
+  "date": "2026-12-24",
   "episodes": [
     {
       "name": "The Headlines",
       "title": "U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump\u2019s $25 Million Red Cross Headquarters Deal",
-      "date": "Today",
+      "date": "Dec 23",
       "duration": "11 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+      "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
       "date": "Today",
-      "duration": "40 min",
+      "duration": "30 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "Claude Opus 5.6: Everything You Need to Know",
+      "title": "6 Things to Build With AI Before 2027",
       "date": "Today",
-      "duration": "26 min",
+      "duration": "43 min",
       "is_today": true
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Claude Opus 5.6, AI Agents, and the Future of Shopping",
-      "date": "Today",
+      "date": "Dec 23",
       "duration": "23 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
