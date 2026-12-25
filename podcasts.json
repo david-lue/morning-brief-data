@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-24T18:39:52.580936+00:00",
-  "date": "2026-12-24",
+  "fetched_at": "2026-12-25T18:39:42.498995+00:00",
+  "date": "2026-12-25",
   "episodes": [
     {
       "name": "The Headlines",
@@ -12,16 +12,16 @@
     {
       "name": "The Daily",
       "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
-      "date": "Today",
+      "date": "Dec 24",
       "duration": "30 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "AI Daily Brief",
       "title": "6 Things to Build With AI Before 2027",
-      "date": "Today",
+      "date": "Dec 24",
       "duration": "43 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "AI + a16z",
