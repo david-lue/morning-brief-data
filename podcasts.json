@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T18:39:42.498995+00:00",
-  "date": "2026-12-25",
+  "fetched_at": "2026-12-26T17:37:32.081984+00:00",
+  "date": "2026-12-26",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,10 +11,10 @@
     },
     {
       "name": "The Daily",
-      "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
-      "date": "Dec 24",
-      "duration": "30 min",
-      "is_today": false
+      "title": "Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]",
+      "date": "Today",
+      "duration": "64 min",
+      "is_today": true
     },
     {
       "name": "AI Daily Brief",
