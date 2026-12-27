@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T17:37:32.081984+00:00",
-  "date": "2026-12-26",
+  "fetched_at": "2026-12-27T17:59:33.812880+00:00",
+  "date": "2026-12-27",
   "episodes": [
     {
       "name": "The Headlines",
@@ -11,17 +11,17 @@
     },
     {
       "name": "The Daily",
-      "title": "Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]",
+      "title": "Play This Episode",
       "date": "Today",
-      "duration": "64 min",
+      "duration": "40 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "6 Things to Build With AI Before 2027",
-      "date": "Dec 24",
-      "duration": "43 min",
-      "is_today": false
+      "title": "The 10 Most Important AI Stories of 2026",
+      "date": "Today",
+      "duration": "26 min",
+      "is_today": true
     },
     {
       "name": "AI + a16z",
@@ -32,8 +32,8 @@
     },
     {
       "name": "Hugging Face",
-      "title": "Claude Opus 5.6, AI Agents, and the Future of Shopping",
-      "date": "Dec 23",
+      "title": "How to Sell Your Podcast Back Catalog to AI Companies",
+      "date": "Dec 26",
       "duration": "23 min",
       "is_today": false
     }
