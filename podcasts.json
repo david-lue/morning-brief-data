@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-27T17:59:33.812880+00:00",
-  "date": "2026-12-27",
+  "fetched_at": "2026-12-28T22:19:45.008030+00:00",
+  "date": "2026-12-28",
   "episodes": [
     {
       "name": "The Headlines",
-      "title": "U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump\u2019s $25 Million Red Cross Headquarters Deal",
-      "date": "Dec 23",
-      "duration": "11 min",
-      "is_today": false
+      "title": "Trump Says U.S. Has Attacked Cuba",
+      "date": "Today",
+      "duration": "10 min",
+      "is_today": true
     },
     {
       "name": "The Daily",
-      "title": "Play This Episode",
+      "title": "The 30 Greatest Living American Songwriters (Encore)",
       "date": "Today",
-      "duration": "40 min",
+      "duration": "45 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "The 10 Most Important AI Stories of 2026",
+      "title": "Debating 2027 AI Predictions with Kevin Roose",
       "date": "Today",
-      "duration": "26 min",
+      "duration": "55 min",
       "is_today": true
     },
     {
