@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-30T23:36:12.556156+00:00",
-  "date": "2026-12-30",
+  "fetched_at": "2026-12-31T19:46:18.219428+00:00",
+  "date": "2026-12-31",
   "episodes": [
     {
       "name": "The Headlines",
       "title": "Trump Says U.S. Is \u2018Not Finished\u2019 With Cuba, and Meta A.I. Chief\u2019s Controversial Comments",
-      "date": "Today",
+      "date": "Dec 30",
       "duration": "10 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "The Daily",
-      "title": "Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)",
+      "title": "How a 1,000-Year-Old Tapestry Took London by Storm (Encore)",
       "date": "Today",
-      "duration": "37 min",
+      "duration": "35 min",
       "is_today": true
     },
     {
       "name": "AI Daily Brief",
-      "title": "A 2027 AI Strategy Playbook for Your Team",
+      "title": "15 AI Ideas That Will Define 2027",
       "date": "Today",
-      "duration": "63 min",
+      "duration": "26 min",
       "is_today": true
     },
     {
@@ -32,10 +32,10 @@
     },
     {
       "name": "Hugging Face",
-      "title": "How to Sell Your Podcast Back Catalog to AI Companies",
-      "date": "Dec 26",
-      "duration": "23 min",
-      "is_today": false
+      "title": "Podcast Studio Licenses Data for Over $11K to AI Labs",
+      "date": "Today",
+      "duration": "19 min",
+      "is_today": true
     }
   ]
 }
