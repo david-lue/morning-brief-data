@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T19:46:18.219428+00:00",
-  "date": "2026-12-31",
+  "fetched_at": "2027-01-01T19:45:07.373366+00:00",
+  "date": "2027-01-01",
   "episodes": [
     {
       "name": "The Headlines",
@@ -12,16 +12,16 @@
     {
       "name": "The Daily",
       "title": "How a 1,000-Year-Old Tapestry Took London by Storm (Encore)",
-      "date": "Today",
+      "date": "Dec 31",
       "duration": "35 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "AI Daily Brief",
       "title": "15 AI Ideas That Will Define 2027",
-      "date": "Today",
+      "date": "Dec 31",
       "duration": "26 min",
-      "is_today": true
+      "is_today": false
     },
     {
       "name": "AI + a16z",
@@ -33,9 +33,9 @@
     {
       "name": "Hugging Face",
       "title": "Podcast Studio Licenses Data for Over $11K to AI Labs",
-      "date": "Today",
+      "date": "Dec 31",
       "duration": "19 min",
-      "is_today": true
+      "is_today": false
     }
   ]
 }
